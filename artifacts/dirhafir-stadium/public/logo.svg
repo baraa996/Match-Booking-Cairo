@@ -1,0 +1,7 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="40" cy="40" r="38" stroke="#10c878" stroke-width="3" fill="#0d2240" opacity="0.95"/>
+  <polygon points="40,15 47,25 44,35 36,35 33,25" fill="white" opacity="0.95"/>
+  <polygon points="60,30 65,40 58,47 50,45 50,35" fill="rgba(255,255,255,0.7)"/>
+  <polygon points="20,30 15,40 22,47 30,45 30,35" fill="rgba(255,255,255,0.7)"/>
+  <polygon points="47,55 52,65 40,67 28,65 33,55 40,50" fill="rgba(255,255,255,0.6)"/>
+</svg>

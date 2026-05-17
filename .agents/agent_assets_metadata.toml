@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "wG1QErekXj5SD2fB2VEq0"
+uri = "file://project-backup.tar.gz"
+type = "unspecified"
+title = "ملعب مسكنة الرياضي — نسخة احتياطية كاملة"

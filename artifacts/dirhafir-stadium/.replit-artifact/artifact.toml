@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ملعب ديرحافر الرياضي"
+version = "1.0.0"
+id = "artifacts/dirhafir-stadium"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24074
+
+[services.development]
+run = "pnpm --filter @workspace/dirhafir-stadium run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dirhafir-stadium", "run", "build" ]
+publicDir = "artifacts/dirhafir-stadium/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24074"
+BASE_PATH = "/"
